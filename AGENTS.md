@@ -69,7 +69,7 @@ Three bot identities write to this repo:
 
 **Never use the operator's personal PAT for routine writes.** The only legitimate PAT uses are admin operations not delegated to a bot (e.g., creating the repo via fork, configuring branch protection, App management).
 
-**Token route on visits-01:**
+**Token route on the operator host:**
 
 ```bash
 TOKEN=$(~/.claude/github-apps/generate-token.sh restore-claude-builder)
